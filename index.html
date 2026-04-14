@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Iuri Maia | Portifolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400&family=Jost:wght@200;400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="stage">
+      <div class="page-media" aria-hidden="true">
+        <div class="bg-layer"></div>
+        <div id="bg-video">
+          <video id="bg-video-element" autoplay muted loop playsinline preload="auto"></video>
+            <source src="res/aguaviva_nadando.mp4" type="video/mp4" />
+          </video>
+        </div>
+      </div>
+
+      <section class="canvas" id="hero" aria-label="Portfolio hero section">
+        <header class="glass-nav" aria-label="Main navigation">
+          <a class="pill pill-active" href="#hero">home</a>
+          <a class="pill" href="#about">about</a>
+          <a class="pill" href="#projects">projects</a>
+        </header>
+
+        <section class="subtitle-block" aria-label="Title section">
+          <div class="left-stack" aria-hidden="true">
+            <span>UI</span>
+            <span>UX</span>
+            <span>WEB</span>
+          </div>
+
+          <div class="title-stack">
+            <h1>Portifolio</h1>
+          </div>
+        </section>
+
+        <section class="info-cards" aria-label="Highlights">
+          <article class="info-card">
+            <p>
+              Building solutions<br />
+              with GSAP, THREE.JS<br />
+              BootStrap
+            </p>
+          </article>
+
+          <article class="info-card info-card-small">
+            <p>
+              Creating LandPages websites with focus in perfomance and user
+              experience
+            </p>
+          </article>
+        </section>
+      </section>
+
+      <span id="projects" class="projects-anchor" aria-hidden="true"></span>
+
+      <section class="about-canvas" id="about" aria-label="About section">
+        <header class="about-nav" aria-label="Secondary navigation">
+          <a class="about-pill about-pill-home" href="#hero">home</a>
+          <a class="about-pill about-pill-active" href="#about">about</a>
+          <a class="about-pill" href="#projects">projects</a>
+        </header>
+
+        <img
+          class="about-portrait"
+          src="res/model_iuri.webp"
+          alt="Portrait visual"
+          loading="lazy"
+        />
+
+        <div class="about-content">
+          <h2>Iuri Mauricio</h2>
+
+          <div class="about-meta">
+            <p>
+              Graduando de Sistemas de Informação pela Ufs, Tenho Grande
+              Paixão em desenvolvimento de sites interativos bem otimizados,
+              com foco na experiencia de usuário
+            </p>
+            <h3>Front-end Development</h3>
+          </div>
+        </div>
+      </section>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
